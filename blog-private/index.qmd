@@ -1,5 +1,8 @@
 ---
 title: "Private Blogs"
+format:
+  html:
+    include-in-header: robots.html
 ---
 
 [Rückschau 2026](/Rueckschau-2026)

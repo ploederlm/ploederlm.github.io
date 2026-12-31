@@ -1,5 +1,8 @@
 ---
 title: "Rückschau 2026"
+format:
+  html:
+    include-in-header: robots.html
 ---
 
 Blabla
